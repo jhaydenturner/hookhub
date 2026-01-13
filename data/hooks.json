@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "name": "claude-code-hooks-mastery",
+    "category": "workflow",
+    "description": "Master all 8 Claude Code hook lifecycle events with JSON payload examples. Great for learning hooks and understanding the event system.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler"
+  },
+  {
+    "id": "2",
+    "name": "claude-hooks",
+    "category": "workflow",
+    "description": "TypeScript-powered hook system with full type safety and auto-completion for Claude Code. Write hooks with strongly-typed payloads.",
+    "repoUrl": "https://github.com/johnlindquist/claude-hooks",
+    "author": "johnlindquist"
+  },
+  {
+    "id": "3",
+    "name": "claudekit",
+    "category": "workflow",
+    "description": "Automatic enhancement of Claude's reasoning with 4 configurable thinking levels and session-aware activation.",
+    "repoUrl": "https://github.com/carlrannaberg/claudekit",
+    "author": "carlrannaberg"
+  },
+  {
+    "id": "4",
+    "name": "claude-code-hooks-multi-agent-observability",
+    "category": "observability",
+    "description": "Real-time monitoring for Claude Code agents via WebSocket with a Vue 3 dashboard for tracking hook events.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
+    "author": "disler"
+  },
+  {
+    "id": "5",
+    "name": "claude-code-showcase",
+    "category": "formatting",
+    "description": "Auto-format code, run tests on file changes, type-check TypeScript, and block edits on protected branches.",
+    "repoUrl": "https://github.com/ChrisWiles/claude-code-showcase",
+    "author": "ChrisWiles"
+  },
+  {
+    "id": "6",
+    "name": "my-claude-code-setup",
+    "category": "workflow",
+    "description": "Starter settings, hooks, and slash commands with a memory bank system for retaining context across sessions.",
+    "repoUrl": "https://github.com/centminmod/my-claude-code-setup",
+    "author": "centminmod"
+  },
+  {
+    "id": "7",
+    "name": "decider-claude-hooks",
+    "category": "validation",
+    "description": "Comprehensive hooks to enforce clean code practices and automate workflows with validation checks.",
+    "repoUrl": "https://github.com/decider/claude-hooks",
+    "author": "decider"
+  },
+  {
+    "id": "8",
+    "name": "awesome-claude-code",
+    "category": "other",
+    "description": "A curated list of awesome commands, files, and workflows for Claude Code. Great resource for discovering more hooks.",
+    "repoUrl": "https://github.com/hesreallyhim/awesome-claude-code",
+    "author": "hesreallyhim"
+  }
+]
